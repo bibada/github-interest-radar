@@ -1,0 +1,15 @@
+{
+  "title": "bibada 的 GitHub 兴趣周报",
+  "interests": [
+    {"name": "AI 工具", "query": "topic:ai"},
+    {"name": "开发效率", "query": "topic:developer-tools"},
+    {"name": "自动化", "query": "topic:automation"}
+  ],
+  "language": "",
+  "min_stars": 100,
+  "active_days": 90,
+  "max_items": 10,
+  "candidates_per_interest": 30,
+  "exclude_seen": false,
+  "exclude_repos": []
+}
