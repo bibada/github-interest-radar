@@ -372,6 +372,11 @@ def make_report(config, capture, history):
 
 
 def main(argv=None):
+    # Windows runners and redirected consoles may default to a Western code page.
+    # Reports and CLI messages use UTF-8 consistently, including help and errors.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="backslashreplace")
     parser = argparse.ArgumentParser(description="GitHub 兴趣周报：按主题发现项目，生成 Markdown / HTML / JSON。")
     parser.add_argument("--config", type=Path, default=ROOT / "config.json", help="配置文件路径")
     parser.add_argument("--output", type=Path, default=ROOT / "reports", help="报告目录")

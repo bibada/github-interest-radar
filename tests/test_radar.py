@@ -190,6 +190,17 @@ class RadarTests(unittest.TestCase):
                 radar.load_history(path)
             self.assertEqual(path.read_text(encoding="utf-8"), original)
 
+    def test_cli_overrides_western_console_encoding(self):
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp) / "western-console"
+            result = subprocess.run([sys.executable, str(radar.ROOT / "radar.py"), "--demo",
+                "--output", str(out)], capture_output=True, encoding="utf-8",
+                env={**__import__("os").environ, "PYTHONIOENCODING": "cp1252", "PYTHONUTF8": "0"})
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("完成：10 个项目", result.stdout)
+            self.assertIn("演示", result.stderr)
+            self.assertTrue((out / "latest.md").exists())
+
 
 if __name__ == "__main__":
     unittest.main()
