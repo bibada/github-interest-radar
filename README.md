@@ -6,12 +6,13 @@
 
 [![Tests](https://github.com/bibada/github-interest-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/bibada/github-interest-radar/actions/workflows/ci.yml)
 [![Weekly digest](https://github.com/bibada/github-interest-radar/actions/workflows/weekly.yml/badge.svg)](https://github.com/bibada/github-interest-radar/actions/workflows/weekly.yml)
+[![Interactive report](https://github.com/bibada/github-interest-radar/actions/workflows/pages.yml/badge.svg)](https://github.com/bibada/github-interest-radar/actions/workflows/pages.yml)
 
 Discover active GitHub projects matching your interests and turn them into a weekly digest in **Markdown, HTML and JSON**. Run this small Python tool locally, or let GitHub Actions collect and commit a new digest every week.
 
 **Python 3.11+ · No third-party runtime dependencies · Windows, macOS and Linux · MIT**
 
-[Read the latest real digest](reports/latest.md) · [See a demo digest](examples/demo-report.md) · [Download the project](https://github.com/bibada/github-interest-radar/archive/refs/heads/main.zip) · [Report an issue](https://github.com/bibada/github-interest-radar/issues/new/choose)
+[Open the interactive digest](https://bibada.github.io/github-interest-radar/) · [Try the online demo](https://bibada.github.io/github-interest-radar/demo.html) · [Read the Markdown digest](reports/latest.md) · [Download the project](https://github.com/bibada/github-interest-radar/archive/refs/heads/main.zip) · [Report an issue](https://github.com/bibada/github-interest-radar/issues/new/choose)
 
 ## Why use it?
 
@@ -21,6 +22,7 @@ Discover active GitHub projects matching your interests and turn them into a wee
 
 - **Balanced discovery:** deduplicate across topics and select in rounds so one topic cannot fill the entire digest.
 - **A report you can explore:** search, filter by interest and save favorites in the HTML report.
+- **Eight interface languages:** switch English, Chinese, Japanese, French, Spanish, German, Brazilian Portuguese and Korean without reloading the data.
 - **Honest history:** the first run shows no Star delta; later runs label the actual observation interval.
 - **A weekly routine:** an included Actions workflow collects data and commits reports in your repository.
 - **An offline first look:** try a clearly labeled demo without a token or network access.
@@ -39,7 +41,9 @@ Downloaded the ZIP? Extract it, open a terminal in the project folder and run th
 
 The demo uses synthetic Star counts, dates and repository IDs; links point to real projects. It writes to `demo-output/` and keeps production history separate.
 
-**Documentation is available in eight languages. The current CLI messages, recommendation explanations and report interface are in Chinese. Repository descriptions stay in their original language.** Translating the docs does not change the application's interface language.
+**Documentation and the interactive HTML report are available in eight languages.** Use the language selector at the top of the report; the browser remembers your choice when storage is available. Recommendation explanations, dates and numbers follow the selected language. Repository descriptions, custom titles and custom topic names retain their original text. CLI messages and Markdown digests currently remain in Chinese.
+
+The [live page](https://bibada.github.io/github-interest-radar/) displays the latest recorded capture, with its timestamp. The [demo page](https://bibada.github.io/github-interest-radar/demo.html) uses explicitly labeled synthetic data. Both run entirely in the browser and require no visitor token. They do not start new GitHub API searches from the page. See [online demo and publishing](docs/ONLINE.md).
 
 ## Generate your own digest
 
@@ -96,7 +100,7 @@ HTML favorites stay in the current browser. They do not add GitHub Stars or sync
 1. Fork this repository and edit `config.json`.
 2. Open **Actions → Weekly Interest Radar**. If GitHub asks, enable workflows in your fork.
 3. Select **Run workflow** to generate the first digest.
-4. The workflow uses GitHub's built-in `GITHUB_TOKEN` and commits reports and observations back to the repository.
+4. The workflow uses GitHub's built-in `GITHUB_TOKEN`, commits reports and observations, and calls the Pages publishing workflow after collection succeeds. For your own fork, enable **Settings → Pages → Source: GitHub Actions** first.
 
 The schedule is **Monday 01:17 UTC / 09:17 UTC+8**. Scheduled runs may be delayed. Repository policies or branch protection may block automated commits; prolonged inactivity in a public repository may disable scheduled workflows.
 
@@ -128,7 +132,8 @@ CI covers Windows and Ubuntu with Python 3.11 and 3.14. The [validation record](
 
 ## Next improvements
 
-- [ ] Localize the report interface and CLI messages.
+- [x] Localize the HTML report interface and provide an online interactive demo.
+- [ ] Localize CLI messages and Markdown digests.
 - [ ] Add an editable browser form for interest settings.
 - [ ] Export and import browser favorites.
 

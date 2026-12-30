@@ -14,7 +14,7 @@ Découvrez des projets GitHub récemment actifs qui correspondent à vos thèmes
 
 - Filtrer par thème, mots-clés, langage principal, nombre minimal de Stars et activité récente.
 - Éliminer les doublons entre thèmes et alterner les thèmes lors de la sélection.
-- Conserver les liens sources, les descriptions originales et les motifs de sélection en chinois.
+- Conserver les liens sources et les descriptions originales, avec des motifs dans la langue de l’interface.
 - Rechercher, filtrer et enregistrer des favoris dans le rapport HTML.
 - Afficher la période réellement observée pour chaque variation de Stars, sans estimer de hausse au premier lancement.
 
@@ -30,7 +30,11 @@ python radar.py --demo --open
 
 Sous Windows, vous pouvez aussi ouvrir demo.bat. Les Stars, dates et identifiants de la démo sont synthétiques ; les liens pointent vers de vrais projets. La démo utilise un historique séparé et ne représente pas leur popularité actuelle.
 
-**La documentation est disponible en huit langues. Les messages du terminal, les motifs de sélection et l’interface des rapports restent actuellement en chinois. Les descriptions des projets sont conservées dans leur langue d’origine.**
+**La documentation et le rapport HTML interactif sont disponibles en huit langues.** Le sélecteur en haut de page change aussi les motifs de sélection, les dates et les nombres. Le navigateur mémorise ce choix lorsque le stockage est disponible. Descriptions, titres personnalisés et noms de thèmes personnalisés restent dans leur langue d’origine. Les messages du terminal et les versions Markdown restent actuellement en chinois.
+
+[Sélection réelle en ligne](https://bibada.github.io/github-interest-radar/) · [Démo interactive](https://bibada.github.io/github-interest-radar/demo.html) · [Configuration de publication, en anglais](ONLINE.md)
+
+La page réelle affiche une collecte datée ; la démo indique clairement ses données synthétiques. Recherche, filtres, favoris et changement de langue restent dans le navigateur. Aucun jeton visiteur ni nouvelle recherche GitHub API ne sont nécessaires.
 
 ## Créer votre sélection
 

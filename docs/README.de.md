@@ -14,7 +14,7 @@ Finde zuletzt aktive GitHub-Projekte zu deinen Themen und erstelle einen wöchen
 
 - Nach Themen, Suchbegriffen, primärer Programmiersprache, Mindestzahl an Stars und Aktivität filtern.
 - Doppelte Projekte entfernen und Themen bei der Auswahl abwechseln.
-- Quelllinks, Originalbeschreibungen und chinesische Auswahlbegründungen anzeigen.
+- Quelllinks, Originalbeschreibungen und Auswahlbegründungen in der gewählten Oberflächensprache anzeigen.
 - Im HTML-Bericht suchen, nach Themen filtern und lokale Favoriten speichern.
 - Star-Veränderungen mit dem tatsächlichen Beobachtungszeitraum anzeigen; beim ersten Lauf nichts hochrechnen.
 
@@ -30,7 +30,11 @@ python radar.py --demo --open
 
 Unter Windows lässt sich auch demo.bat öffnen. Stars, Daten und Repository-IDs der Demo sind synthetisch; die Links führen zu echten Projekten. Die Demo nutzt einen getrennten Verlauf und bildet keine aktuelle Beliebtheit ab.
 
-**Die Dokumentation ist in acht Sprachen verfügbar. CLI-Meldungen, Auswahlbegründungen und Berichtsoberfläche sind derzeit auf Chinesisch. Projektbeschreibungen bleiben in ihrer Originalsprache.**
+**Die Dokumentation und der interaktive HTML-Bericht sind in acht Sprachen verfügbar.** Die Sprachauswahl oben ändert auch Begründungen, Datumsangaben und Zahlen. Der Browser merkt sich die Auswahl, wenn Speicher verfügbar ist. Beschreibungen, eigene Titel und eigene Themenbezeichnungen bleiben unverändert. CLI-Meldungen und Markdown-Berichte sind weiterhin auf Chinesisch.
+
+[Aktueller Online-Bericht](https://bibada.github.io/github-interest-radar/) · [Interaktive Demo](https://bibada.github.io/github-interest-radar/demo.html) · [Veröffentlichung einrichten, auf Englisch](ONLINE.md)
+
+Der Online-Bericht zeigt eine datierte Erfassung; die Demo kennzeichnet synthetische Daten. Suche, Filter, Favoriten und Sprache laufen im Browser. Besuchertoken oder neue GitHub-API-Suchen sind nicht erforderlich.
 
 ## Eigenen Bericht erstellen
 

@@ -1,0 +1,50 @@
+name: Publish interactive report
+on:
+  push:
+    branches: [main]
+    paths:
+      - assets/**
+      - scripts/build_site.py
+      - radar.py
+      - reports/latest.json
+      - examples/demo-capture.json
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - name: Verify report and site builder
+        run: python -m unittest discover -s tests -v
+      - name: Build self-contained pages
+        env:
+          REPOSITORY: ${{ github.repository }}
+        run: python scripts/build_site.py --repository "$REPOSITORY"
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload only the generated site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -21,7 +21,7 @@ import webbrowser
 ROOT = Path(__file__).resolve().parent
 UTC = timezone.utc
 DISPLAY_TZ = timezone(timedelta(hours=8))
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 FIELDS = ("id", "full_name", "description", "language", "stargazers_count",
           "forks_count", "created_at", "pushed_at", "topics", "license",
           "archived", "fork", "private", "disabled")
@@ -350,8 +350,14 @@ def render_markdown(report):
 
 def render_html(report):
     template = (ROOT / "assets" / "report.html").read_text(encoding="utf-8")
-    payload = json.dumps(report, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
-    return template.replace("__RADAR_DATA__", payload)
+    translations = read_json(ROOT / "assets" / "translations.json")
+    script = (ROOT / "assets" / "report.js").read_text(encoding="utf-8")
+    def safe_json(value):
+        return json.dumps(value, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+    payload = safe_json({**report, "app_version": VERSION})
+    return (template.replace("__RADAR_DATA__", payload)
+            .replace("__RADAR_TRANSLATIONS__", safe_json(translations))
+            .replace("__RADAR_SCRIPT__", script))
 
 
 def make_report(config, capture, history):

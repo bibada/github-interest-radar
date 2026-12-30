@@ -1,6 +1,15 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 — 2026-12-30
+
+### Interactive reports and publishing
+
+- Added eight HTML interface languages with browser language detection, a persistent selector, localized numbers, dates and metadata-based selection reasons.
+- Preserved original project descriptions and custom collection labels; CLI messages and Markdown digests remain Chinese.
+- Added a static online digest and a separate clearly labeled demo. Neither page requests a visitor token or performs new API searches.
+- Added a Pages workflow and a reusable publishing job after successful weekly collection.
+- Added six checks for language pack completeness, placeholders, site outputs and live/demo isolation, bringing the test suite to 24.
+- Kept downloaded HTML reports self-contained, with no external scripts or translation service.
 
 ### Documentation and community
 
@@ -8,7 +17,7 @@
 - Preserved the full Chinese setup and troubleshooting guide.
 - Added direct links to real and demo digests, a ZIP download and workflow status badges.
 - Added contribution guidance, issue forms and a pull request template.
-- Clarified that translated documentation does not localize the current Chinese CLI or report interface.
+- Distinguished the eight-language HTML interface from the still-Chinese CLI messages and Markdown digests.
 
 ## 0.1.0 — 2026-12-30
 

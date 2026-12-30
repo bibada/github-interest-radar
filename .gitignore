@@ -8,4 +8,5 @@ __pycache__/
 Thumbs.db
 demo-output/
 test-output/
+_site/
 *.tmp

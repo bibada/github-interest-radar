@@ -20,3 +20,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Offline demo
         run: python radar.py --demo --output test-output
+      - name: Build the static site without new API calls
+        run: python scripts/build_site.py --output test-output/site
+      - name: Check browser JavaScript syntax
+        run: node --check assets/report.js

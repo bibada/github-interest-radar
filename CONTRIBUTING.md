@@ -29,7 +29,8 @@ Python 3.11+ is required. No third-party runtime dependency is needed. Code chan
 - Keep all eight language links at the top of every introduction.
 - Preserve literal CLI flags, JSON field names and GitHub query syntax.
 - Explain that `language` filters programming languages, not the report interface.
-- Keep the current product limit clear: CLI messages, recommendation explanations and the report interface are in Chinese.
+- The HTML report and its rule-based reasons support eight interface languages. CLI messages and Markdown digests are still Chinese. Keep original project descriptions and custom content distinct from translated interface labels.
+- When changing the report UI, update every pack in `assets/translations.json`; placeholder keys must match the English pack.
 - Keep synthetic demo data distinct from real captures and use the same schedule: Monday 01:17 UTC. Localize time conversions accurately.
 - If a behavior changes, update affected translations in the same pull request when possible.
 

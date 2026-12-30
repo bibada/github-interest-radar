@@ -2,6 +2,8 @@
 
 [English overview](../README.md) | [Chinese overview](README.zh-CN.md)
 
+v0.2 新增了[在线交互报告](https://bibada.github.io/github-interest-radar/)和[演示页面](https://bibada.github.io/github-interest-radar/demo.html)。HTML 报告顶部可切换八种语言，并在浏览器存储可用时记住选择。命令行提示和 Markdown 周报仍为中文；[在线站点说明](ONLINE.md)包含部署步骤。
+
 ## 项目概览
 
 [![Tests](https://github.com/bibada/github-interest-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/bibada/github-interest-radar/actions/workflows/ci.yml)

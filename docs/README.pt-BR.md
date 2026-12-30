@@ -14,7 +14,7 @@ Descubra projetos do GitHub com atividade recente que correspondam aos seus tema
 
 - Filtre por tema, palavras-chave, linguagem principal, mínimo de Stars e atividade recente.
 - Remova duplicatas e alterne entre os temas durante a seleção.
-- Mantenha links de origem, descrições originais e justificativas de seleção em chinês.
+- Mantenha links de origem e descrições originais, com justificativas no idioma da interface.
 - Pesquise, filtre e salve favoritos locais no relatório HTML.
 - Veja a variação de Stars com o intervalo real de observação, sem estimativas na primeira execução.
 
@@ -30,7 +30,11 @@ python radar.py --demo --open
 
 No Windows, também é possível abrir `demo.bat`. Stars, datas e IDs da demonstração são sintéticos; os links apontam para projetos reais. A demonstração usa um histórico separado e não representa a popularidade atual.
 
-**A documentação está disponível em oito idiomas. As mensagens do terminal, as justificativas e a interface dos relatórios continuam em chinês. As descrições dos projetos permanecem no idioma original.**
+**A documentação e o relatório HTML interativo estão disponíveis em oito idiomas.** O seletor no topo também altera justificativas, datas e números. O navegador lembra a escolha quando o armazenamento está disponível. Descrições, títulos personalizados e nomes de temas personalizados mantêm o texto original. As mensagens do terminal e os relatórios Markdown continuam em chinês.
+
+[Resumo real on-line](https://bibada.github.io/github-interest-radar/) · [Demo interativa](https://bibada.github.io/github-interest-radar/demo.html) · [Configuração de publicação, em inglês](ONLINE.md)
+
+A página real mostra uma coleta com data; a demo identifica os dados sintéticos. Busca, filtros, favoritos e idioma funcionam no navegador, sem token do visitante nem novas buscas na API do GitHub.
 
 ## Gere seu próprio resumo
 
