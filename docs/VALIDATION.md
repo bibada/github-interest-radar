@@ -4,7 +4,7 @@
 
 | 检查 | 结果 |
 | --- | --- |
-| Windows / Python 3.14 自动测试 | 17 项通过 |
+| Windows / Python 3.14 本地自动测试 | 18 项通过，包含英文控制台编码回归测试 |
 | 离线端到端运行 | 从 12 个去重候选生成 10 条推荐，输出 Markdown / HTML / JSON |
 | HTML 报告中的 JavaScript | Node.js 语法检查通过 |
 | 历史快照与重复运行 | 首次不推算增星，同日观测幂等，支持负变化及真实比较间隔 |
@@ -12,10 +12,16 @@
 | 输入处理 | 仓库元数据通过 HTML 文本节点与 JSON 转义呈现，Markdown 特殊字符转义 |
 | 本机直接在线采集 | GitHub API 连接超时，未完成端到端验证 |
 | 本机 HTTP 代理 127.0.0.1:7892 | 连接超时，未完成在线验证 |
-| 远程 GitHub Actions | 已提供工作流文件，尚未上传或触发 |
-| Python 3.11 / Ubuntu | 已配置 CI，尚未实际远程运行 |
+| 远程 GitHub Actions CI | Windows / Ubuntu，Python 3.11 / 3.14 四组任务全部通过 |
+| 真实周报端到端运行 | GitHub 云端采集 83 个去重候选，输出 10 个推荐，无采集警告；报告与历史已自动提交 |
 | 浏览器交互和移动端视觉 | 尚未完成人工浏览器验收 |
 
-演示数据不用于证明在线采集或实时热度。17 项测试中，网络响应通过模拟对象验证。需要在代理或直连可用后运行 `python radar.py` 完成真实在线验收。
+演示数据不用于证明在线采集或实时热度。18 项自动测试中的网络响应使用模拟对象；真实在线链路另由 GitHub 云端工作流验证。
+
+- [四组 CI 测试结果](https://github.com/bibada/github-interest-radar/actions/runs/52670285029)
+- [真实周报运行结果](https://github.com/bibada/github-interest-radar/actions/runs/52670491493)
+- [最新真实周报](../reports/latest.md)
+
+首次远程运行发现英文 Windows 控制台使用 CP1252 编码时无法输出中文，现已在命令行入口统一配置 UTF-8，并加入回归测试。云端运行不依赖本机 7892 代理端口；本机网络限制仍保留为单独的环境说明。
 
 本次 Context7 文档查询不可用，接口、代理和工作流用法改为核对 GitHub 与 Python 官方文档。README 附有相关来源。

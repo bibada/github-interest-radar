@@ -1,12 +1,14 @@
 # GitHub Interest Radar · 兴趣周报
 
+[![Tests](https://github.com/bibada/github-interest-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/bibada/github-interest-radar/actions/workflows/ci.yml)
+
 把「今天看什么开源项目」变成一份可追溯、可收藏的中文周报。
 
 输入兴趣主题，筛选近期活跃的 GitHub 项目，自动输出 **Markdown、HTML 和 JSON**。为 bibada 的第一个完整开源作品设计。
 
 **Python 3.11+ · 无第三方运行依赖 · Windows / macOS / Linux**
 
-[查看示例周报](examples/demo-report.md) · [HTML 示例（下载后打开）](examples/demo-report.html)
+[阅读最新真实周报](reports/latest.md) · [查看演示周报](examples/demo-report.md) · [HTML 示例（下载后打开）](examples/demo-report.html)
 
 ## 功能
 
@@ -14,7 +16,7 @@
 - 跨主题去重，并按主题轮流选取，避免单一主题占满全部推荐。
 - 每条推荐带原始链接、项目原文简介、中文入选理由、语言和许可证。
 - HTML 报告支持搜索、主题筛选和浏览器本地收藏；也可以打印或存成 PDF。
-- 每天保留一份候选 Star 快照，逐项标注比较区间；同一天重跑不会伪造增星。
+- 每个采集日保留一份候选 Star 快照，逐项标注比较区间；同一天重跑不会伪造增星。
 - 可选排除往期推荐；内置每周生成并提交报告的 GitHub Actions 工作流。
 - 网络失败明确报错，部分主题失败会在报告中提示。离线演示使用独立历史。
 
