@@ -1,0 +1,23 @@
+name: Feature or translation / 功能与翻译建议
+description: Suggest a concrete improvement / 提出具体改进建议
+title: "[Idea] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: User need / 使用需求
+      description: What are you trying to do? / 你希望完成什么任务？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement / 改进建议
+      description: For translations, include the language and current wording / 翻译建议请注明语言和原文
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example / 示例
+      description: A small example makes the suggestion easier to assess / 小示例有助于理解建议

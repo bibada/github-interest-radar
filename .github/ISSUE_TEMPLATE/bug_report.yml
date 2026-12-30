@@ -1,0 +1,33 @@
+name: Bug report / 问题反馈
+description: Report a reproducible problem / 提交可复现的问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Describe the problem in your preferred language. Remove private data from logs. / 可使用你熟悉的语言，请移除日志中的隐私信息。"
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened / 实际表现
+      description: Include what you expected to happen / 同时说明期望的结果
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: Include the command and relevant config fields / 附上运行命令和相关配置
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / 运行环境
+      placeholder: Windows 11, Python 3.14; or GitHub Actions run URL
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output / 相关输出
+      render: text
