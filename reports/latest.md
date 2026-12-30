@@ -1,10 +1,10 @@
 # bibada 的 GitHub 兴趣周报
 
-采集时间：2026-12-30 11:23（UTC+8）
+采集时间：2026-12-30 15:37（UTC+8）
 
 模式：GitHub Search API 采集快照
 
-从 83 个去重候选中选出 10 个项目。
+从 86 个去重候选中选出 10 个项目。
 
 > 这是兴趣推荐周报，不是 GitHub 官方 Trending 榜。排序参考累计 Star、近期推送和兴趣覆盖，并按主题轮流选取。Star 变化只来自本地历史快照，区间会逐项标注；首次采集不推算周增星。
 
@@ -12,91 +12,91 @@
 
 Fair\-code workflow automation platform with native AI capabilities\. Combine visual building with custom code, self\-host or cloud, 400\+ integrations\.
 
-- 入选理由：匹配「AI 工具 / 自动化」；近 0 天有代码推送；累计 215,994 Star。
+- 入选理由：匹配「AI 工具 / 自动化」；近 0 天有代码推送；累计 216,011 Star。
 - 语言：TypeScript · 许可证：NOASSERTION
-- 累计 Star：215,994 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:21:27Z · 首次推荐
+- 累计 Star：216,011 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:30:14Z · 曾经推荐
 
-## 2. [QwenLM/qwen\-code](https://github.com/QwenLM/qwen-code)
+## 2. [affaan\-m/ECC](https://github.com/affaan-m/ECC)
 
-Open\-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi\-model \(OpenAI/Anthropic/Gemini/Qwen\) &amp; SDK\.
+The agent harness performance optimization system\. Skills, instincts, memory, security, and research\-first development for Claude Code, Codex, Opencode, Cursor and beyond\.
 
-- 入选理由：匹配「AI 工具 / 开发效率」；近 0 天有代码推送；累计 31,688 Star。
-- 语言：TypeScript · 许可证：Apache\-2\.0
-- 累计 Star：31,688 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:21:19Z · 首次推荐
+- 入选理由：匹配「开发效率」；近 0 天有代码推送；累计 331,874 Star。
+- 语言：JavaScript · 许可证：MIT
+- 累计 Star：331,874 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:37:22Z · 首次推荐
 
-## 3. [Significant\-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
+## 3. [stablyai/orca](https://github.com/stablyai/orca)
 
-AutoGPT gives you a team of AI experts for research, content, sales, and operations\. Use the managed platform or self\-host with your own infrastructure and model access\.
+Orca lets you run a fleet of bots with your own subscription \(e\.g\. Claude Code, Grok, Agy, Codex\)\. Available on desktop, mobile and remote runtime\.
 
-- 入选理由：匹配「AI 工具 / 自动化」；近 0 天有代码推送；累计 188,820 Star。
-- 语言：Python · 许可证：NOASSERTION
-- 累计 Star：188,820 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:22:56Z · 首次推荐
+- 入选理由：匹配「自动化」；近 0 天有代码推送；累计 224,157 Star。
+- 语言：TypeScript · 许可证：MIT
+- 累计 Star：224,157 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:36:56Z · 曾经推荐
 
 ## 4. [morluto/rea](https://github.com/morluto/rea)
 
 Reverse engineer anything, Reimagine everything\. RE anything from app behavior down to native binaries\.   Discord:                  https://discord\.gg/reatools
 
-- 入选理由：匹配「AI 工具」；近 0 天有代码推送；累计 515,846 Star。
+- 入选理由：匹配「AI 工具」；近 0 天有代码推送；累计 516,174 Star。
 - 语言：TypeScript · 许可证：MIT
-- 累计 Star：515,846 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:21:13Z · 首次推荐
+- 累计 Star：516,174 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:36:39Z · 曾经推荐
 
-## 5. [l0ng\-ai/openidea](https://github.com/l0ng-ai/openidea)
+## 5. [lidge\-jun/opencodex](https://github.com/lidge-jun/opencodex)
 
-Open\-source IDE with a workspace for running coding agents in parallel\. Code intelligence, debugger, Git, database and HTTP clients for 60\+ languages\. Built in Rust for macOS, Windows and Linux\.
+Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM \(Claude, Gemini, Grok, DeepSeek, Ollama…\) with Codex CLI, App, SDK, and Claude Code
 
-- 入选理由：匹配「开发效率」；近 0 天有代码推送；累计 17,928 Star。
-- 语言：TypeScript · 许可证：Apache\-2\.0
-- 累计 Star：17,928 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:21:30Z · 首次推荐
-
-## 6. [stablyai/orca](https://github.com/stablyai/orca)
-
-Orca lets you run a fleet of bots with your own subscription \(e\.g\. Claude Code, Grok, Agy, Codex\)\. Available on desktop, mobile and remote runtime\.
-
-- 入选理由：匹配「自动化」；近 0 天有代码推送；累计 223,505 Star。
+- 入选理由：匹配「开发效率」；近 0 天有代码推送；累计 19,254 Star。
 - 语言：TypeScript · 许可证：MIT
-- 累计 Star：223,505 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:23:20Z · 首次推荐
+- 累计 Star：19,254 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:36:20Z · 首次推荐
+
+## 6. [langgenius/dify](https://github.com/langgenius/dify)
+
+Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace\. Deploy on cloud, VPC, or self\-hosted, so teams move from prototype to production without rebuilding the stack\.
+
+- 入选理由：匹配「自动化」；近 0 天有代码推送；累计 163,968 Star。
+- 语言：Python · 许可证：Apache\-2\.0
+- 累计 Star：163,968 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:26:51Z · 曾经推荐
 
 ## 7. [openclaw/openclaw](https://github.com/openclaw/openclaw)
 
 The AI that really does things\. Any OS\. Any Platform\. The lobster way\. 🦞 
 
-- 入选理由：匹配「AI 工具」；近 0 天有代码推送；累计 397,062 Star。
+- 入选理由：匹配「AI 工具」；近 0 天有代码推送；累计 397,070 Star。
 - 语言：TypeScript · 许可证：MIT
-- 累计 Star：397,062 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:23:22Z · 首次推荐
+- 累计 Star：397,070 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:37:14Z · 曾经推荐
 
-## 8. [getagentseal/codeburn](https://github.com/getagentseal/codeburn)
+## 8. [l0ng\-ai/openidea](https://github.com/l0ng-ai/openidea)
 
-Free, local tool to track AI coding token usage and cost across 37 tools and agents \(Claude Code, Cursor, Codex, Gemini and more\), by model, project, and task\. npx codeburn
+Open\-source IDE with a workspace for running coding agents in parallel\. Code intelligence, debugger, Git, database and HTTP clients for 60\+ languages\. Built in Rust for macOS, Windows and Linux\.
 
-- 入选理由：匹配「开发效率」；近 0 天有代码推送；累计 12,217 Star。
-- 语言：TypeScript · 许可证：MIT
-- 累计 Star：12,217 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:01:39Z · 首次推荐
+- 入选理由：匹配「开发效率」；近 0 天有代码推送；累计 18,015 Star。
+- 语言：TypeScript · 许可证：Apache\-2\.0
+- 累计 Star：18,015 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:35:22Z · 曾经推荐
 
-## 9. [langgenius/dify](https://github.com/langgenius/dify)
+## 9. [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig)
 
-Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace\. Deploy on cloud, VPC, or self\-hosted, so teams move from prototype to production without rebuilding the stack\.
+⚙️🦀 Build modular and scalable LLM Applications in Rust
 
-- 入选理由：匹配「自动化」；近 0 天有代码推送；累计 163,961 Star。
-- 语言：Python · 许可证：Apache\-2\.0
-- 累计 Star：163,961 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T02:51:11Z · 首次推荐
+- 入选理由：匹配「AI 工具 / 自动化」；近 0 天有代码推送；累计 9,577 Star。
+- 语言：Rust · 许可证：MIT
+- 累计 Star：9,577 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:24:23Z · 首次推荐
 
 ## 10. [NousResearch/hermes\-agent](https://github.com/NousResearch/hermes-agent)
 
 The agent that grows with you
 
-- 入选理由：匹配「AI 工具」；近 0 天有代码推送；累计 277,598 Star。
+- 入选理由：匹配「AI 工具」；近 0 天有代码推送；累计 277,740 Star。
 - 语言：Python · 许可证：NOASSERTION
-- 累计 Star：277,598 · Star 变化：暂无历史对比
-- 最近代码推送：2026-12-30T03:23:08Z · 首次推荐
+- 累计 Star：277,740 · Star 变化：暂无历史对比
+- 最近代码推送：2026-12-30T07:33:54Z · 曾经推荐
 
 ## 采集口径
 
