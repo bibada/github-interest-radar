@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "title": "bibada 的 GitHub 兴趣周报",
+  "fetched_at": "2026-12-30T03:23:23Z",
+  "source": "github_search_api",
+  "demo": false,
+  "warnings": [],
+  "candidate_count": 83,
+  "interests": [
+    "AI 工具",
+    "开发效率",
+    "自动化"
+  ],
+  "queries": [
+    {
+      "interest": "AI 工具",
+      "query": "topic:ai is:public archived:false fork:false stars:>=100 pushed:>=2026-10-01"
+    },
+    {
+      "interest": "开发效率",
+      "query": "topic:developer-tools is:public archived:false fork:false stars:>=100 pushed:>=2026-10-01"
+    },
+    {
+      "interest": "自动化",
+      "query": "topic:automation is:public archived:false fork:false stars:>=100 pushed:>=2026-10-01"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 193215554,
+      "full_name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": 215994,
+      "forks": 62039,
+      "pushed_at": "2026-12-30T03:21:27Z",
+      "created_at": "2019-06-22T09:24:21Z",
+      "license": "NOASSERTION",
+      "interests": [
+        "AI 工具",
+        "自动化"
+      ],
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 88.34,
+      "seen_before": false,
+      "reason": "匹配「AI 工具 / 自动化」；近 0 天有代码推送；累计 215,994 Star。"
+    },
+    {
+      "id": 1008713177,
+      "full_name": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "language": "TypeScript",
+      "stars": 31688,
+      "forks": 3692,
+      "pushed_at": "2026-12-30T03:21:19Z",
+      "created_at": "2025-06-26T01:37:46Z",
+      "license": "Apache-2.0",
+      "interests": [
+        "AI 工具",
+        "开发效率"
+      ],
+      "topics": [
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-coding",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "llm"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 82.09,
+      "seen_before": false,
+      "reason": "匹配「AI 工具 / 开发效率」；近 0 天有代码推送；累计 31,688 Star。"
+    },
+    {
+      "id": 614765452,
+      "full_name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "language": "Python",
+      "stars": 188820,
+      "forks": 45754,
+      "pushed_at": "2026-12-30T03:22:56Z",
+      "created_at": "2023-03-16T09:21:07Z",
+      "license": "NOASSERTION",
+      "interests": [
+        "AI 工具",
+        "自动化"
+      ],
+      "topics": [
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent-builder",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 87.9,
+      "seen_before": false,
+      "reason": "匹配「AI 工具 / 自动化」；近 0 天有代码推送；累计 188,820 Star。"
+    },
+    {
+      "id": 1209966933,
+      "full_name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "language": "TypeScript",
+      "stars": 515846,
+      "forks": 122063,
+      "pushed_at": "2026-12-30T03:21:13Z",
+      "created_at": "2026-04-14T00:51:32Z",
+      "license": "MIT",
+      "interests": [
+        "AI 工具"
+      ],
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "blood",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 84.51,
+      "seen_before": false,
+      "reason": "匹配「AI 工具」；近 0 天有代码推送；累计 515,846 Star。"
+    },
+    {
+      "id": 1428347546,
+      "full_name": "l0ng-ai/openidea",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+      "language": "TypeScript",
+      "stars": 17928,
+      "forks": 1803,
+      "pushed_at": "2026-12-30T03:21:30Z",
+      "created_at": "2026-10-21T12:23:14Z",
+      "license": "Apache-2.0",
+      "interests": [
+        "开发效率"
+      ],
+      "topics": [
+        "code-editor",
+        "cross-platform",
+        "dap",
+        "database-client",
+        "debugger",
+        "desktop-app",
+        "developer-tools",
+        "git"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 73.57,
+      "seen_before": false,
+      "reason": "匹配「开发效率」；近 0 天有代码推送；累计 17,928 Star。"
+    },
+    {
+      "id": 1183888342,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 223505,
+      "forks": 14604,
+      "pushed_at": "2026-12-30T03:23:20Z",
+      "created_at": "2026-03-17T03:28:57Z",
+      "license": "MIT",
+      "interests": [
+        "自动化"
+      ],
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 81.79,
+      "seen_before": false,
+      "reason": "匹配「自动化」；近 0 天有代码推送；累计 223,505 Star。"
+    },
+    {
+      "id": 1103012935,
+      "full_name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "language": "TypeScript",
+      "stars": 397062,
+      "forks": 83304,
+      "pushed_at": "2026-12-30T03:23:22Z",
+      "created_at": "2025-11-24T10:16:47Z",
+      "license": "MIT",
+      "interests": [
+        "AI 工具"
+      ],
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 83.66,
+      "seen_before": false,
+      "reason": "匹配「AI 工具」；近 0 天有代码推送；累计 397,062 Star。"
+    },
+    {
+      "id": 1209889782,
+      "full_name": "getagentseal/codeburn",
+      "url": "https://github.com/getagentseal/codeburn",
+      "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
+      "language": "TypeScript",
+      "stars": 12217,
+      "forks": 965,
+      "pushed_at": "2026-12-30T03:01:39Z",
+      "created_at": "2026-04-13T22:11:53Z",
+      "license": "MIT",
+      "interests": [
+        "开发效率"
+      ],
+      "topics": [
+        "ai-coding",
+        "claude-code",
+        "cli",
+        "codex",
+        "cost-tracking",
+        "cursor-ide",
+        "developer-tools",
+        "menubar"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 72.32,
+      "seen_before": false,
+      "reason": "匹配「开发效率」；近 0 天有代码推送；累计 12,217 Star。"
+    },
+    {
+      "id": 626805178,
+      "full_name": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "language": "Python",
+      "stars": 163961,
+      "forks": 26057,
+      "pushed_at": "2026-12-30T02:51:11Z",
+      "created_at": "2023-04-12T07:40:24Z",
+      "license": "Apache-2.0",
+      "interests": [
+        "自动化"
+      ],
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "automation",
+        "claude",
+        "deepseek"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 80.78,
+      "seen_before": false,
+      "reason": "匹配「自动化」；近 0 天有代码推送；累计 163,961 Star。"
+    },
+    {
+      "id": 1024554267,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 277598,
+      "forks": 63840,
+      "pushed_at": "2026-12-30T03:23:08Z",
+      "created_at": "2025-07-22T22:22:28Z",
+      "license": "NOASSERTION",
+      "interests": [
+        "AI 工具"
+      ],
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex"
+      ],
+      "days_since_push": 0,
+      "star_change": null,
+      "baseline_at": null,
+      "baseline_days": null,
+      "score": 82.49,
+      "seen_before": false,
+      "reason": "匹配「AI 工具」；近 0 天有代码推送；累计 277,598 Star。"
+    }
+  ]
+}
